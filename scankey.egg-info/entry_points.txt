@@ -1,0 +1,2 @@
+[console_scripts]
+scankey = scankey.cli:cli

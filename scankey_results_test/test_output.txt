@@ -1,0 +1,58 @@
+========================================================================
+  SCANKEY — Exposed AI API Key Scan Report
+  Generated: 2026-05-20 08:04:18 UTC
+  Total findings: 3
+========================================================================
+
+── Platform: GITHUB (2 findings) ──
+
+  [1] OpenAI — openai_project_key
+      Severity  : HIGH
+      Key (redacted): sk-pro****678stu
+      Repo      : mycompany/webapp
+      URL       : https://github.com/mycompany/webapp
+      File      : config/.env
+      Line      : 12
+      Context   : OPENAI_API_KEY=sk-proj-abc123def456ghi789jkl012mno345pqr678stu
+      Found at  : 2026-05-20T00:04:18.042484+00:00
+
+  [2] Google Cloud — google_service_account
+      Severity  : CRITICAL
+      Key (redacted): AIzaSy****y12345
+      Repo      : startup/mobile-app
+      URL       : https://github.com/startup/mobile-app
+      File      : src/config.ts
+      Line      : 23
+      Context   : const GOOGLE_AI_KEY = "AIzaSyB-abc..."
+      Found at  : 2026-05-20T00:04:18.042504+00:00
+
+
+── Platform: GITLAB (1 findings) ──
+
+  [1] Anthropic — anthropic_api_key
+      Severity  : HIGH
+      Key (redacted): sk-ant****PQR234
+      Repo      : other-org/backend
+      URL       : https://gitlab.com/other-org/backend
+      File      : server/.env.local
+      Line      : 5
+      Context   : ANTHROPIC_API_KEY=sk-ant-api03-xyzABC...
+      Found at  : 2026-05-20T00:04:18.042499+00:00
+
+
+────────────────────────────────────────────────────────────────────────
+  Summary by Provider
+────────────────────────────────────────────────────────────────────────
+  OpenAI                         :    1
+  Anthropic                      :    1
+  Google Cloud                   :    1
+
+  Severity Breakdown:
+    critical :    1
+    high     :    2
+    medium   :    0
+    low      :    0
+
+========================================================================
+  End of Report
+========================================================================

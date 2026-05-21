@@ -1,0 +1,51 @@
+{
+  "scan_metadata": {
+    "generated_at": "2026-05-20T08:04:18.043640",
+    "total_findings": 3,
+    "tool": "scankey"
+  },
+  "findings": [
+    {
+      "provider": "OpenAI",
+      "key_type": "openai_project_key",
+      "description": "OpenAI project-scoped API key",
+      "severity": "high",
+      "match": "sk-pro****678stu",
+      "file_path": "config/.env",
+      "repo_full_name": "mycompany/webapp",
+      "repo_url": "https://github.com/mycompany/webapp",
+      "platform": "github",
+      "line_number": 12,
+      "context": "OPENAI_API_KEY=sk-proj-abc123def456ghi789jkl012mno345pqr678stu",
+      "found_at": "2026-05-20T00:04:18.042484+00:00"
+    },
+    {
+      "provider": "Anthropic",
+      "key_type": "anthropic_api_key",
+      "description": "Anthropic (Claude) API key",
+      "severity": "high",
+      "match": "sk-ant****PQR234",
+      "file_path": "server/.env.local",
+      "repo_full_name": "other-org/backend",
+      "repo_url": "https://gitlab.com/other-org/backend",
+      "platform": "gitlab",
+      "line_number": 5,
+      "context": "ANTHROPIC_API_KEY=sk-ant-api03-xyzABC...",
+      "found_at": "2026-05-20T00:04:18.042499+00:00"
+    },
+    {
+      "provider": "Google Cloud",
+      "key_type": "google_service_account",
+      "description": "Google Cloud service account JSON key",
+      "severity": "critical",
+      "match": "AIzaSy****y12345",
+      "file_path": "src/config.ts",
+      "repo_full_name": "startup/mobile-app",
+      "repo_url": "https://github.com/startup/mobile-app",
+      "platform": "github",
+      "line_number": 23,
+      "context": "const GOOGLE_AI_KEY = \"AIzaSyB-abc...\"",
+      "found_at": "2026-05-20T00:04:18.042504+00:00"
+    }
+  ]
+}
